@@ -1,0 +1,9 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: 6
+    paths:
+        - src
+        - tests/Fixtures/User.php # uses the HasAccess trait so it gets analysed
+        - tests/Fixtures/Enrollment.php # uses HasDataScope
